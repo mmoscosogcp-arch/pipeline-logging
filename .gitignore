@@ -1,0 +1,26 @@
+# Archivos generados por el ETL
+ventas.db
+etl.log
+alertas.log
+
+# Entorno virtual
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Variables de entorno
+.env
+.env.local
+
+# Editores / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
